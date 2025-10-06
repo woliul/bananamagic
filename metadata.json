@@ -1,0 +1,5 @@
+{
+  "name": "Banana Magic - AI Photo Editor",
+  "description": "An intelligent background remover application powered by Google's Gemini Nano Banana model. Upload an image, and the AI will automatically detect the main subject and remove the background, providing a clean, transparent image for download.",
+  "requestFramePermissions": []
+}
